@@ -37,17 +37,8 @@ export default function App() {
     </header>
 
     <main id="home">
-      <section className="hero" id="discover">
-        <div className="hero-content">
-          <div className="hero-kicker"><Sparkles size={14}/> YOUR K-POP WALLPAPER SPACE</div>
-          <h1>Your lockscreen.<br/><span>Your favourite people.</span></h1>
-          <p>A little inspiration for the screen you look at every day.</p>
-          <a className="hero-link" href="#idols">Explore the collection <ArrowUpRight size={16}/></a>
-        </div>
-        <div className="hero-side-note"><span>01 — 08</span><span>MADE FOR THE FANDOM</span></div>
-      </section>
+      <section className="archive-section" id="discover">
 
-      <section className="archive-section" id="idols">
         <div className="section-heading">
           <div><span className="section-kicker">THE COLLECTION</span><h2>{onlySaved ? 'Your saved picks' : 'Find your bias.'}</h2><p>{onlySaved ? 'All your favourites, together in one place.' : 'Browse your favourite artists and discover a new wallpaper.'}</p></div>
           <span className="result-count">{String(visible.length).padStart(2, '0')} <small>RESULTS</small></span>
